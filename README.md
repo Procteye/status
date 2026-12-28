@@ -1,12 +1,12 @@
 # Procteye status
 
 Uptime monitor and public status page for [Procteye](https://procteye.com), live at
-[status.procteye.com](https://status.procteye.com) (fallback:
-[procteye.github.io/status](https://procteye.github.io/status)).
+[status.procteye.com](https://status.procteye.com).
 
 - **Checks:** [Upptime](https://github.com/upptime/upptime) probes every component in
   `.upptimerc.yml` every 5 minutes from GitHub Actions and records the results in
   `history/`, `api/` and `graphs/`. An outage opens an issue labelled `status`.
+- **Not found:** GitHub Pages serves `site/404.html` for unknown addresses.
 - **Page:** `site/` is a static page that reads `history/summary.json` and the
   `status` issues in the browser. The "Procteye status site" workflow publishes it,
   with an Atom feed of incidents (`.github/scripts/build-feed.mjs`), to `gh-pages`.
@@ -24,7 +24,7 @@ the page reads `preview/` instead of GitHub.
 ## Tests
 
 ```sh
-node --test .github/scripts/build-feed.test.mjs
+node --test .github/scripts/*.test.mjs
 ```
 
 ## Licence

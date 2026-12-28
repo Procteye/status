@@ -9,9 +9,15 @@
 <link rel="apple-touch-icon" href="brand/app-icon.svg">
 <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plus-jakarta-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="https://status.procteye.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Procteye">
+<meta property="og:title" content="Procteye Status">
+<meta property="og:description" content="Live status, 90-day uptime and incident history for the Procteye website, API, test service, recruiter app and docs.">
+<meta property="og:url" content="https://status.procteye.com/">
 <meta name="theme-color" content="#0051d5">
 <script src="theme-init.js?v=2"></script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <link rel="alternate" type="application/atom+xml" title="Procteye status incidents" href="feed.xml">
 </head>
 <body>
@@ -25,7 +31,7 @@
       <a href="https://docs.procteye.com/changelog">What's new</a>
       <a href="https://github.com/Procteye/status/issues?q=is%3Aissue+label%3Astatus">Incident history</a>
     </div>
-    <a class="btn btn-primary btn-sm" href="feed.xml" type="application/atom+xml">Subscribe</a>
+    <a class="btn btn-primary btn-sm" href="feed.xml" type="application/atom+xml">RSS feed</a>
   </nav>
 </header>
 
@@ -37,10 +43,10 @@
         <h1 id="headline">Checking every service.</h1>
         <p class="lede" id="lede">Live status of the Procteye website, API, test service, recruiter app and docs.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="feed.xml" type="application/atom+xml">Subscribe to updates</a>
+          <a class="btn btn-primary" href="feed.xml" type="application/atom+xml">Follow by RSS</a>
           <a class="btn btn-secondary" href="mailto:support@procteye.com">Email support</a>
         </div>
-        <p class="fallback">If status.procteye.com doesn't load, the same page is at <a href="https://procteye.github.io/status/">procteye.github.io/status</a>.</p>
+        <p class="note">Add the RSS feed to a feed reader app to see every incident there. We don't send status updates by email.</p>
       </div>
 
       <section class="panel" aria-labelledby="panel-title">
@@ -112,7 +118,7 @@
         <ul>
           <li><a href="https://procteye.com/support">Support</a></li>
           <li><a href="https://github.com/Procteye/status/issues?q=is%3Aissue+label%3Astatus">Incident history</a></li>
-          <li><a href="feed.xml" type="application/atom+xml">Subscribe</a></li>
+          <li><a href="feed.xml" type="application/atom+xml">RSS feed</a></li>
         </ul>
       </div>
       <div>
