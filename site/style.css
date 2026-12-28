@@ -400,7 +400,7 @@ h2 {
 .from-30 { display: none; }
 
 /* The landing navbar folds its links away below 1024px; here they live on
-   in the footer, and the Subscribe button stays. */
+   in the footer, and the RSS button stays. */
 @media (max-width: 1023px) {
   .nav-links { display: none; }
 }
@@ -429,7 +429,12 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
-.fallback { margin-top: 1rem; color: var(--muted); font-size: 0.875rem; }
+.note { max-width: 34rem; margin-top: 1rem; color: var(--muted); font-size: 0.875rem; }
+
+/* 404.html: the message fills the screen, the footer stays at the bottom. */
+.page-404 { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+.missing { flex: 1; display: flex; flex-direction: column; justify-content: center; padding-block: 4rem; }
+.missing h1 { margin-top: 0; }
 
 /* Dark surfaces take the reversed lockup, as on the landing site. */
 :root[data-theme="dark"] .brand img { content: url("brand/lockup-reverse.svg"); }
